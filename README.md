@@ -67,6 +67,28 @@ dotnet run --project src/DiabloDamageCalculator
 
 ---
 
+## 🚀 Modo "todo en uno" (un solo archivo)
+
+Si prefieres **un único archivo** para llevarlo a tu PC y ejecutarlo, usa:
+
+- `DiabloImmortalDamageCalculator_AllInOne.cs`
+
+Ese archivo contiene **todo el programa completo** (modelos, cálculo, menús y renderizado) en una sola pieza.
+
+Compilación/ejecución rápida:
+
+```bash
+# Opción 1: dentro de este repo
+dotnet run --project src/DiabloDamageCalculator
+
+# Opción 2: usando el archivo único (copiándolo a un proyecto consola vacío)
+# 1) dotnet new console -n DiabloAIO
+# 2) reemplaza Program.cs por DiabloImmortalDamageCalculator_AllInOne.cs
+# 3) dotnet run
+```
+
+---
+
 ## 📊 Fórmulas usadas
 
 1. **Daño base habilidad** = `Attack × (Multiplicador / 100)`
